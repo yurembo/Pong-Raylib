@@ -1,1 +1,1 @@
-Simple Pong analog is developed with AI
+Простой аналог Pong, разработанный на C с помощью графической библиотеки Raylib и ИИ GigaCode
