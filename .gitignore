@@ -1,0 +1,26 @@
+# Папки с результатами сборки
+/build/
+/bin/
+/obj/
+
+# Файлы компиляции
+*.o
+*.obj
+*.exe
+*.so
+*.dylib
+*.dll
+
+# Файлы прекомпилированных заголовков (если используете PCH)
+*.gch
+*.pch
+
+# Временные и служебные файлы
+*.tmp
+*.log
+
+# Специфичные для среды разработки
+.vscode/
+*.sublime-workspace
+*.suo  # Для Visual Studio (Windows)
+*.sw*   # Для Visual Studio Code
